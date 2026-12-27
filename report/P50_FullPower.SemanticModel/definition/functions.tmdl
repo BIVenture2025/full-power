@@ -1,0 +1,38 @@
+/// One value from the settings table. @param settingName the name as stored.
+function 'Local.Setting' =
+		( settingName : STRING ) =>
+			LOOKUPVALUE ( Setting[Value], Setting[Setting], settingName )
+	lineageTag: a38151d9-4ff8-5f23-b15f-8a6d24279c49
+
+/// Hours with at least this much power, for the half hours in the filter. @param lowestKw the lowest power that counts, kW.
+function 'Local.HoursFrom' =
+		( lowestKw : DOUBLE ) =>
+			DIVIDE ( COUNTROWS ( FILTER ( 'Half Hour', 'Half Hour'[kW] >= lowestKw ) ), Local.Setting ( "Half hours in an hour" ) ) + 0
+	lineageTag: 761b9810-a644-5890-a123-54d333caa146
+
+/// One result of the notebook for the limit that is chosen. @param resultValue the result to read.
+function 'Local.AtLimit' =
+		( resultValue : SCALAR NUMERIC EXPR ) =>
+			VAR LimitKw = [Limit Chosen]
+			RETURN
+				CALCULATE ( resultValue, 'Limit Result'[Limit kW] = LimitKw )
+	lineageTag: d37a1809-cac9-507c-a054-5303705a73a3
+
+/// A waiting time in words. @param waitHours the wait in hours.
+function 'Local.WaitText' =
+		( waitHours : DOUBLE ) =>
+			IF ( waitHours < 1, FORMAT ( waitHours * Local.Setting ( "Minutes in an hour" ), "0" ) & " minutes", FORMAT ( waitHours, IF ( waitHours = INT ( waitHours ), "0", "0.0" ) ) & IF ( waitHours = 1, " hour", " hours" ) )
+	lineageTag: e780b6c3-280d-59ef-b403-852c8ee8ce82
+
+/// An amount in ringgit, as text. @param amountRm the amount in ringgit.
+function 'Local.Ringgit' =
+		( amountRm : DOUBLE ) =>
+			"RM" & FORMAT ( amountRm, "#,0" )
+	lineageTag: 13ad894e-38b9-5deb-b3d5-627b9fcc52cc
+
+/// A power as text. @param powerKw the power in kW.
+function 'Local.Power' =
+		( powerKw : DOUBLE ) =>
+			FORMAT ( powerKw, "#,0" ) & " kW"
+	lineageTag: 4ee1c4fe-f7aa-5495-9607-b32664b23ded
+

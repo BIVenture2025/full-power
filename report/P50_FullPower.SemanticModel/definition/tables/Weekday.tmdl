@@ -1,0 +1,43 @@
+/// Days of the week.
+table Weekday
+	lineageTag: b45b6411-f758-55cf-b15a-a1df1c4e0112
+
+	column 'Weekday Number'
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9fb5346e-97b3-522d-8e99-00c92f3d246e
+		summarizeBy: none
+		sourceColumn: Weekday Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column Weekday
+		dataType: string
+		lineageTag: e071579a-59a9-5847-ad66-37f52a2102cd
+		summarizeBy: none
+		sourceColumn: Weekday
+		sortByColumn: 'Weekday Number'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day Type'
+		dataType: string
+		lineageTag: 1669b47a-bb97-5e33-b6fa-86811e1c35ba
+		summarizeBy: none
+		sourceColumn: Day Type
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Weekday = m
+		mode: import
+		source =
+				let
+				    Rows = {{1,"Monday","Weekday"},{2,"Tuesday","Weekday"},{3,"Wednesday","Weekday"},{4,"Thursday","Weekday"},{5,"Friday","Weekday"},{6,"Saturday","Weekend"},{7,"Sunday","Weekend"}},
+				    Result = #table(type table [#"Weekday Number" = Int64.Type, Weekday = text, #"Day Type" = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

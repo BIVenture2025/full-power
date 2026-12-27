@@ -1,0 +1,71 @@
+/// Rates of two countries, as examples.
+table Example
+	lineageTag: c6817e71-8276-5e44-b9fc-9e31d0ab1ac2
+
+	column Country
+		isKey
+		dataType: string
+		lineageTag: 456e3aa6-17f5-5981-b16e-fe95fdeed8e6
+		summarizeBy: none
+		sourceColumn: Country
+		sortByColumn: 'Country Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Country Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 489c091a-20c7-5b5e-9b0e-ec07fe8af5b7
+		summarizeBy: none
+		sourceColumn: Country Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Charge per kW'
+		dataType: string
+		lineageTag: 4e52ad61-f8e5-5210-b330-d0fc938bbd69
+		summarizeBy: none
+		sourceColumn: Charge per kW
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Price per kWh'
+		dataType: string
+		lineageTag: 84ee2dff-661b-522b-a782-7e82587e7c5d
+		summarizeBy: none
+		sourceColumn: Price per kWh
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Per kW'
+		dataType: double
+		isHidden
+		formatString: #,0.00
+		lineageTag: ee084810-6a28-557d-a94a-6567f47b34ad
+		summarizeBy: none
+		sourceColumn: Per kW
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Per kWh'
+		dataType: double
+		isHidden
+		formatString: #,0.0000
+		lineageTag: fe3c5269-ba0a-5dd3-9d33-6128e20d6cb2
+		summarizeBy: none
+		sourceColumn: Per kWh
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Example = m
+		mode: import
+		source =
+				let
+				    Rows = {{"South Korea, 2018",1,"8,320 won","114 won on average",8320,113.78},{"Malaysia, from July 2025",2,"RM89.27","29.83 sen",89.27,0.2983}},
+				    Result = #table(type table [Country = text, #"Country Order" = Int64.Type, #"Charge per kW" = text, #"Price per kWh" = text, #"Per kW" = number, #"Per kWh" = number], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

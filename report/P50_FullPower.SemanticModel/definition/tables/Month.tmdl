@@ -1,0 +1,35 @@
+/// Months of 2018.
+table Month
+	lineageTag: 960141e5-f721-58bf-ad67-e52cd1efd738
+
+	column 'Month Number'
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5200acc4-6ffd-5e74-b0bd-8dada88e0714
+		summarizeBy: none
+		sourceColumn: Month Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: string
+		lineageTag: 23f548d9-ae57-5d94-8cf6-085a50c4bba1
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Number'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Month = m
+		mode: import
+		source =
+				let
+				    Rows = {{1,"Jan"},{2,"Feb"},{3,"Mar"},{4,"Apr"},{5,"May"},{6,"Jun"},{7,"Jul"},{8,"Aug"},{9,"Sep"},{10,"Oct"},{11,"Nov"},{12,"Dec"}},
+				    Result = #table(type table [#"Month Number" = Int64.Type, Month = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

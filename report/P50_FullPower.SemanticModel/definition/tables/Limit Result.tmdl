@@ -1,0 +1,78 @@
+/// One row per power limit: what waits, and for how long. Written by the notebook NB_Power_Limits.
+table 'Limit Result'
+	lineageTag: e6630064-f272-50a4-9057-a37585121d3c
+
+	column 'Limit kW'
+		isKey
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0a9a570d-da53-5576-970a-8baa638e8b5c
+		summarizeBy: none
+		sourceColumn: limit_kw
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Days Touched'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6a65dc47-d4eb-5bf5-a247-961de1cb53e7
+		summarizeBy: none
+		sourceColumn: days_touched
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'kWh Waiting'
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 19c636d0-e32f-5ba0-bae5-2987708dd362
+		summarizeBy: none
+		sourceColumn: kwh_waiting
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Usual Wait Hours'
+		dataType: double
+		isHidden
+		formatString: 0.0
+		lineageTag: b111b381-1f1a-52e1-beb2-b81066a35857
+		summarizeBy: none
+		sourceColumn: usual_wait_hours
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Longest Wait Hours'
+		dataType: double
+		isHidden
+		formatString: 0.0
+		lineageTag: c65dae03-e95e-5af2-8dd0-65766bcca3fd
+		summarizeBy: none
+		sourceColumn: longest_wait_hours
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Top kW'
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 280253f3-4d89-557a-b168-3450f6787070
+		summarizeBy: none
+		sourceColumn: top_kw
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Limit Result' = m
+		mode: import
+		source =
+				let
+				    Packed = Text.Combine({
+				        "H4sIAAAAAAAC/02Q4WpDIQxG//dZQjCaaHyaUtbSXtrtjvWWsrffl3SwIYp6NCfJbXlftv31ScfD932/rY+3y+lI1+dl/zws2/Jxpsf9cbjlaX9ZH193uq0f59N9+3+1rZ+IsatWqHYlUdHmLJMaFxqdjYC47OrArg2S4rMK15EP+sQChAetYCeFvKoL+6SKv+bgIMGrkcxBvRR1DlxIB94ABEYC4kIqNjt7JwESD57+Br/0hiSnVR71xS146hV60biarhyVIL7EoqnX0IuRdwQVoYKfkZymXWF3HKRNbpqwB0y1Qh2RR1X2F9SY6bUoW6m3xubJsu50WjiRCdqoNVkkbWk0GBVhWf2XFLLUWXSaBs9XkjEtVegcYfDfNB8sffcDha6sPgoCAAA="}),
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText(Packed, BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"limit_kw", Int64.Type}, {"days_touched", Int64.Type}, {"kwh_waiting", type number}, {"usual_wait_hours", type number}, {"longest_wait_hours", type number}, {"top_kw", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

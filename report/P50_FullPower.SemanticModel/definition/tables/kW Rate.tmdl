@@ -1,0 +1,24 @@
+/// Charge for each kW of a month's highest half hour, RM. Set by a slider.
+table 'kW Rate'
+	lineageTag: a49390b3-b0e0-5dea-9f2a-29b4dcdaaea3
+
+	column 'kW Rate'
+		dataType: int64
+		formatString: 0
+		lineageTag: 00ee4dec-6e6f-5751-ae3f-b4615193b785
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'kW Rate' = calculated
+		mode: import
+		source = GENERATESERIES ( 0, 150, 1 )
+
+	annotation PBI_Id = c71ca967b77f56be817ed7e604d012b4
+

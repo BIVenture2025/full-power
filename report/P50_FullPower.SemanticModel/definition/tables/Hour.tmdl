@@ -1,0 +1,25 @@
+/// Hours of the day.
+table Hour
+	lineageTag: 2b4099a8-c671-5261-9d63-a9041d422873
+
+	column 'Hour Number'
+		isKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 3d2afaab-c470-5cb8-b312-510157f04207
+		summarizeBy: none
+		sourceColumn: Hour Number
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Hour = m
+		mode: import
+		source =
+				let
+				    Rows = {{0},{1},{2},{3},{4},{5},{6},{7},{8},{9},{10},{11},{12},{13},{14},{15},{16},{17},{18},{19},{20},{21},{22},{23}},
+				    Result = #table(type table [#"Hour Number" = Int64.Type], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

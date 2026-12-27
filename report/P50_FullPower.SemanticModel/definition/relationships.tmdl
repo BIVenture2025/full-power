@@ -1,0 +1,20 @@
+relationship 651607c1-39e0-5310-b482-40d123b2b311
+	fromColumn: 'Half Hour'.'Month Number'
+	toColumn: Month.'Month Number'
+
+relationship 0d989092-542c-5548-9e86-bf0970378df4
+	fromColumn: 'Half Hour'.'Weekday Number'
+	toColumn: Weekday.'Weekday Number'
+
+relationship 5ba4940c-1d7a-5a04-b7c5-4710a598e397
+	fromColumn: 'Half Hour'.'Hour Number'
+	toColumn: Hour.'Hour Number'
+
+relationship 5b6afafa-c4bb-57c5-b50d-7b870e40a76e
+	fromColumn: 'Half Hour'.Slot
+	toColumn: 'Time of Day'.Slot
+
+relationship 558b1eda-a3df-546a-ab15-09618749df43
+	fromColumn: 'Limit Month'.'Month Number'
+	toColumn: Month.'Month Number'
+

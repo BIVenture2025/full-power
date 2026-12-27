@@ -1,0 +1,33 @@
+/// Default choices the report reads. Written from the settings file.
+table Setting
+	lineageTag: 7fdd79a4-1e4f-564d-b70f-64c016fb7ee7
+
+	column Setting
+		isKey
+		dataType: string
+		lineageTag: ea6a74a0-5def-5801-97dd-fd1a00270f5f
+		summarizeBy: none
+		sourceColumn: Setting
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: double
+		formatString: 0.0000
+		lineageTag: ad859815-d1c2-586c-a055-c81fdef8ee03
+		summarizeBy: none
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Setting = m
+		mode: import
+		source =
+				let
+				    Rows = {{"Near full power, %",80},{"Almost idle, %",10},{"Power limit, kW",450},{"Charge per kW a month, RM",89},{"Price per kWh, sen",30},{"Half hours in an hour",2},{"Minutes in an hour",60},{"Months a year",12},{"Smallest share named",0.0005}},
+				    Result = #table(type table [Setting = text, Value = number], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

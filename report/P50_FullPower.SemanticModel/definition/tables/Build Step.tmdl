@@ -1,0 +1,51 @@
+/// How the figures were made in Microsoft Fabric.
+table 'Build Step'
+	lineageTag: 15407c5a-c23a-51d9-9547-97d32f0d9111
+
+	column Order
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 827c54e2-ff5e-5154-ab70-0064a19f0ac1
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Part
+		dataType: string
+		lineageTag: 559df30b-5af9-5374-8f52-78342e6ba710
+		summarizeBy: none
+		sourceColumn: Part
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'What it does'
+		dataType: string
+		lineageTag: d6898fd8-f970-53f7-b8a4-1449b9f11388
+		summarizeBy: none
+		sourceColumn: What it does
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Why it is there'
+		dataType: string
+		lineageTag: bfb341dc-57b4-5d7e-9369-fe9cf412f363
+		summarizeBy: none
+		sourceColumn: Why it is there
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Build Step' = m
+		mode: import
+		source =
+				let
+				    Rows = {{1,"Lakehouse","Keeps the raw file and the clean tables","Later episodes can use the same place"},{2,"Notebook 1: load and check","Moves the midnight readings to the right day, checks all 35,040 readings","The source file puts them under the wrong day"},{3,"Notebook 2: test the limits","Plays the year again under 15 power limits, half hour by half hour","Waiting work carries over to the next half hour. A report formula cannot do that easily"},{4,"Pipeline","Runs both notebooks in order, and stops when a check fails","One click repeats everything"},{5,"This report","Reads a copy of the results","The public link does not depend on Fabric"}},
+				    Result = #table(type table [Order = Int64.Type, Part = text, #"What it does" = text, #"Why it is there" = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

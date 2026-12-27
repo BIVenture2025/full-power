@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "P50_FullPower"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2dbd1fab-c633-5368-8df9-508eb1ea824d"
+  }
+}

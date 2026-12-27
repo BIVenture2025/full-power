@@ -1,0 +1,48 @@
+/// Highest half hour of each month under each power limit. Written by the notebook NB_Power_Limits.
+table 'Limit Month'
+	lineageTag: b8e6bd7a-b4d0-57fe-b5e0-f7df980b9533
+
+	column 'Limit kW'
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: a9e6ec61-c7c7-5c05-9001-96db23347ea2
+		summarizeBy: none
+		sourceColumn: limit_kw
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Number'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4c640bb5-ff01-5c80-a206-10889441501b
+		summarizeBy: none
+		sourceColumn: month_number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Top kW'
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: a71991d2-42e5-5465-bf1a-d1274c7f6543
+		summarizeBy: none
+		sourceColumn: top_kw
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Limit Month' = m
+		mode: import
+		source =
+				let
+				    Packed = Text.Combine({
+				        "H4sIAAAAAAAC/1WS24rcMBAF3/Mtg5GsvkhfsxAIZElmN4QJ+f1ILVuqvJjqufgcuuvn+/P99fbj7+P5+fH6/vbx5/n12+/H6/NX/+zLqemRH/15pOATXMACVrCBHVzBDZwTBybnFe06KrlefIILWMAKNrCDK7iBR6U9MDnf0SWNLfXnxSe4gAWsYAM7uIIbuFfCwOS8os+xpf68+AQXsIAVbGAHV3ADj0p7YHJe0eFSiSOWcGlzAQtYwQZ2cAU38Ki0BybnFR0ulXnEcGlzAQtYwQZ2cAU38Ki0BybnO1rCJYkjSri0uYAFrGADO7iCG7hXwsDkvKLDJYkjSri0uYAFrGADO7iCG3hU2gOT84oOlySOKOHS5gIWsIIN7OAKbuBRaQ9Mzis6XJJ5xHBpcwELWMEGdnAFN/CotAcm5ztawyWNI2q4tLmAR6V6lOBeqekhZwy9Uy2HBHv8aP5hdLKjzR/1Uq0e2WZcwnszw/NKD5007qihk54S/w+f9her1vTpqjWFmrWmULPWFOqqNY26ak2lNLWj1TkxfvSaQzilcUwNp+5eIZVKjXzFvpT7UuxLsS/lvpT70sRi06ydP4qVfFh/Xail86bOjYVbdzPHypwrc6zMsTLnypwr8/9WNgXb+buZTcP668xiWNUsYWkGyYySGSQzSGaUzCiZJS7NLsuqr+9Wt38cOge52QgAAA=="}),
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText(Packed, BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"limit_kw", Int64.Type}, {"month_number", Int64.Type}, {"top_kw", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

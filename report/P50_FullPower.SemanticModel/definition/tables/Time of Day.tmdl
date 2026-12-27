@@ -1,0 +1,35 @@
+/// Half hours of the day.
+table 'Time of Day'
+	lineageTag: 3449497b-339c-5ede-8da0-3593f3484bd7
+
+	column Slot
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c01ae150-21f3-55c5-b9b6-8b97c11e8c85
+		summarizeBy: none
+		sourceColumn: Slot
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Clock Hour'
+		dataType: double
+		formatString: 0.0
+		lineageTag: 7c263e2a-3ab1-55f2-a914-c9a184ea8477
+		summarizeBy: none
+		sourceColumn: Clock Hour
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Time of Day' = m
+		mode: import
+		source =
+				let
+				    Rows = {{0,0.0},{1,0.5},{2,1.0},{3,1.5},{4,2.0},{5,2.5},{6,3.0},{7,3.5},{8,4.0},{9,4.5},{10,5.0},{11,5.5},{12,6.0},{13,6.5},{14,7.0},{15,7.5},{16,8.0},{17,8.5},{18,9.0},{19,9.5},{20,10.0},{21,10.5},{22,11.0},{23,11.5},{24,12.0},{25,12.5},{26,13.0},{27,13.5},{28,14.0},{29,14.5},{30,15.0},{31,15.5},{32,16.0},{33,16.5},{34,17.0},{35,17.5},{36,18.0},{37,18.5},{38,19.0},{39,19.5},{40,20.0},{41,20.5},{42,21.0},{43,21.5},{44,22.0},{45,22.5},{46,23.0},{47,23.5}},
+				    Result = #table(type table [Slot = Int64.Type, #"Clock Hour" = number], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

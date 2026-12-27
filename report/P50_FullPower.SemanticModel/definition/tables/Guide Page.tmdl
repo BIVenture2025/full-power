@@ -1,0 +1,51 @@
+/// What each page answers.
+table 'Guide Page'
+	lineageTag: d620b83e-a90e-5207-a489-28a0f86cf797
+
+	column Order
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e221a0a1-f7b8-539b-bad4-9f023b527809
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Page
+		dataType: string
+		lineageTag: d0d5a30f-6bfa-51fa-9464-114264f9468e
+		summarizeBy: none
+		sourceColumn: Page
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Question
+		dataType: string
+		lineageTag: 3f538989-0f49-5ef5-bbba-e87a298a7ae3
+		summarizeBy: none
+		sourceColumn: Question
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'How to use it'
+		dataType: string
+		lineageTag: 34db9a6f-5535-5dab-9319-2c6a14846e40
+		summarizeBy: none
+		sourceColumn: How to use it
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Guide Page' = m
+		mode: import
+		source =
+				let
+				    Rows = {{1,"Power","How much of the year does the plant need its full power?","Move the slider to change what counts as near full power."},{2,"Limit","What would wait if the plant had a power limit?","Set a limit. Click a month to see its highest day."},{3,"Cost","What does the highest power cost?","Set your own two rates. The start values are Malaysia's, as an example."}},
+				    Result = #table(type table [Order = Int64.Type, Page = text, Question = text, #"How to use it" = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

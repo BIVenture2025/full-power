@@ -1,0 +1,43 @@
+/// Terms used in the report.
+table Word
+	lineageTag: c221828e-9a0b-56dc-ba45-80ca30ec63ad
+
+	column Order
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 83050392-e625-58e3-8595-93790da4c671
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Term
+		dataType: string
+		lineageTag: 9c7a5f8b-a523-59b8-a4e5-d422e86c0900
+		summarizeBy: none
+		sourceColumn: Term
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Meaning
+		dataType: string
+		lineageTag: 601e72e5-006d-5b62-8cfb-a663bce08295
+		summarizeBy: none
+		sourceColumn: Meaning
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Word = m
+		mode: import
+		source =
+				let
+				    Rows = {{1,"Power, kW","How much electricity the plant takes at one moment. Here: the average of a half hour"},{2,"Energy, kWh","Power added up over time. 100 kW for one hour is 100 kWh"},{3,"Highest half hour","The half hour with the most power, in a month or in the year"},{4,"Near full power","At or above 80% of the highest half hour of the year. The slider changes it"},{5,"Almost idle","Below 10% of the highest half hour of the year"},{6,"Power limit","The plant may not go above it. Work that does not fit waits for a later half hour"},{7,"Usual wait","Half of the waits are shorter, half are longer"}},
+				    Result = #table(type table [Order = Int64.Type, Term = text, Meaning = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

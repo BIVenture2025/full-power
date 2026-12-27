@@ -1,0 +1,36 @@
+model Model
+	culture: en-MY
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-MY
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Half Hour", "Limit Change", "Limit Result", "Limit Month", "Setting", "Month", "Weekday", "Hour", "Time of Day", "Power Band", "Example", "Guide Page", "Build Step", "Word", "Assumption", "_Measures"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'Half Hour'
+ref table 'Limit Change'
+ref table 'Limit Result'
+ref table 'Limit Month'
+ref table Setting
+ref table Month
+ref table Weekday
+ref table Hour
+ref table 'Time of Day'
+ref table 'Power Band'
+ref table Example
+ref table 'Guide Page'
+ref table 'Build Step'
+ref table Word
+ref table Assumption
+ref table _Measures
+ref table 'Near Share'
+ref table 'Power Limit'
+ref table 'kW Rate'
+ref table 'kWh Price'
+

@@ -1,0 +1,24 @@
+/// Price of one kWh, sen. Set by a slider.
+table 'kWh Price'
+	lineageTag: 34dc9fa4-76e0-51fe-8b72-c402addc7c78
+
+	column 'kWh Price'
+		dataType: int64
+		formatString: 0
+		lineageTag: eacea5b0-5802-55f1-8a12-c59330131356
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'kWh Price' = calculated
+		mode: import
+		source = GENERATESERIES ( 5, 80, 1 )
+
+	annotation PBI_Id = 9d1fcceb59c85d068bc977de53517f09
+

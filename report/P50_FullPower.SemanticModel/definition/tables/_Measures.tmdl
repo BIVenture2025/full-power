@@ -1,0 +1,404 @@
+/// All measures, in folders.
+table _Measures
+	lineageTag: 5b63881e-68a0-5a8e-893c-8e43178c9c44
+
+	/// Share of the highest power that counts as near full power.
+	measure 'Near Share Chosen' = DIVIDE ( SELECTEDVALUE ( 'Near Share'[Near Share], Local.Setting ( "Near full power, %" ) ), 100 )
+		formatString: 0%
+		displayFolder: Inputs
+		lineageTag: 36467e1f-4f37-576e-bf08-7df58ab07f26
+
+	/// The power limit set by the slider.
+	measure 'Limit Chosen' = SELECTEDVALUE ( 'Power Limit'[Power Limit], Local.Setting ( "Power limit, kW" ) )
+		formatString: #,0" kW"
+		displayFolder: Inputs
+		lineageTag: d9ddbb2b-fd66-5875-b9ba-684d91aa4407
+
+	/// Charge for each kW of a month's highest half hour, in ringgit.
+	measure 'Rate per kW' = SELECTEDVALUE ( 'kW Rate'[kW Rate], Local.Setting ( "Charge per kW a month, RM" ) )
+		formatString: """RM""#,0"
+		displayFolder: Inputs
+		lineageTag: e4f1ac30-9db4-5034-a414-16fa61f379eb
+
+	/// Price of one kWh, in ringgit.
+	measure 'Rate per kWh' = DIVIDE ( SELECTEDVALUE ( 'kWh Price'[kWh Price], Local.Setting ( "Price per kWh, sen" ) ), 100 )
+		formatString: """RM""0.00"
+		displayFolder: Inputs
+		lineageTag: 59745dc6-1482-598a-b34b-e768110640d8
+
+	/// Highest half hour in the filter.
+	measure Power = MAX ( 'Half Hour'[kW] )
+		formatString: #,0" kW"
+		displayFolder: Power
+		lineageTag: 690c1fac-520a-51cc-800c-b268d3fceed7
+
+	/// Highest half hour of the year.
+	measure 'Highest Power' = CALCULATE ( [Power], REMOVEFILTERS () )
+		formatString: #,0" kW"
+		displayFolder: Power
+		lineageTag: a87d3efd-2a40-5a63-bf20-2c4e3549a6ff
+
+	/// Start of the highest half hour of the year.
+	measure 'Highest Time' =
+			VAR HighestKw = [Highest Power]
+			RETURN
+				CALCULATE ( MIN ( 'Half Hour'[Start Time] ), REMOVEFILTERS (), 'Half Hour'[kW] = HighestKw )
+		formatString: d mmm yyyy hh:nn
+		displayFolder: Power
+		lineageTag: d57ffff7-8a27-5dc4-b4ec-9c542abbe774
+
+	/// Average power of the half hours in the filter.
+	measure 'Average Power' = AVERAGE ( 'Half Hour'[kW] )
+		formatString: #,0" kW"
+		displayFolder: Power
+		lineageTag: f21aaec5-a8b0-519a-9be4-9c2d6b15acc1
+
+	/// Average power as a share of the highest half hour of the year.
+	measure 'Average Share' = DIVIDE ( [Average Power], [Highest Power] )
+		formatString: 0%
+		displayFolder: Power
+		lineageTag: dabbdf93-ae6f-537d-b320-df75573fd624
+
+	/// Power from which the plant counts as near full power.
+	measure 'Near Level' = [Near Share Chosen] * [Highest Power]
+		formatString: #,0" kW"
+		displayFolder: Power
+		lineageTag: 73fe699a-4691-5203-ba8a-594ee292541c
+
+	/// Hours near full power.
+	measure 'Near Hours' = Local.HoursFrom ( [Near Level] )
+		formatString: #,0
+		displayFolder: Power
+		lineageTag: 4ba056d6-f87c-52d1-891c-0b1f59dde45d
+
+	/// Days with at least one half hour near full power.
+	measure 'Near Days' =
+			VAR LowestKw = [Near Level]
+			RETURN
+				CALCULATE ( DISTINCTCOUNT ( 'Half Hour'[Day] ), 'Half Hour'[kW] >= LowestKw ) + 0
+		formatString: #,0
+		displayFolder: Power
+		lineageTag: 43b7e482-a494-505a-b907-73868e172aa6
+
+	/// Hours in the filter.
+	measure Hours = Local.HoursFrom ( 0 )
+		formatString: #,0
+		displayFolder: Power
+		lineageTag: f1db53aa-091e-50c2-8c33-d46c2422ab4a
+
+	/// Power below which the plant counts as almost idle.
+	measure 'Low Level' = DIVIDE ( Local.Setting ( "Almost idle, %" ), 100 ) * [Highest Power]
+		formatString: #,0" kW"
+		displayFolder: Power
+		lineageTag: 21ac05e8-f0f7-5935-a331-455c78441e4a
+
+	/// Share of the time the plant is almost idle.
+	measure 'Low Share' = 1 - DIVIDE ( Local.HoursFrom ( [Low Level] ), [Hours] )
+		formatString: 0%
+		displayFolder: Power
+		lineageTag: 58a22c4d-ee4c-5323-9354-025ef348cb18
+
+	/// Hours in each band of power.
+	measure 'Band Hours' =
+			VAR LowKw = SELECTEDVALUE ( 'Power Band'[From %] ) / 100 * [Highest Power]
+			VAR HighKw = SELECTEDVALUE ( 'Power Band'[To %] ) / 100 * [Highest Power]
+			RETURN
+				Local.HoursFrom ( LowKw ) - Local.HoursFrom ( HighKw )
+		formatString: #,0
+		displayFolder: Power
+		lineageTag: 4ff35678-faca-5a32-a198-dc61570d8e70
+
+	/// Average power on weekdays.
+	measure 'Weekday Power' = CALCULATE ( [Average Power], Weekday[Day Type] = "Weekday" )
+		formatString: #,0" kW"
+		displayFolder: Power
+		lineageTag: c9212fdc-d07b-56c4-adc8-4107640acfd1
+
+	/// Average power on Saturday and Sunday.
+	measure 'Weekend Power' = CALCULATE ( [Average Power], Weekday[Day Type] = "Weekend" )
+		formatString: #,0" kW"
+		displayFolder: Power
+		lineageTag: 28c0b0a6-6f63-5b39-bd3a-dbb3f7cc065e
+
+	/// Energy used, kWh.
+	measure Energy = DIVIDE ( SUM ( 'Half Hour'[kW] ), Local.Setting ( "Half hours in an hour" ) )
+		formatString: #,0
+		displayFolder: Power
+		lineageTag: ef87730f-1bd9-5262-aa84-42d0f62cbbb3
+
+	/// Highest half hour of the year with the limit.
+	measure 'Power With Limit' = Local.AtLimit ( MAX ( 'Limit Result'[Top kW] ) )
+		formatString: #,0" kW"
+		displayFolder: Limit
+		lineageTag: 72d0bafc-3268-53b7-8140-e81b05d8dea2
+
+	/// How much lower the highest half hour becomes.
+	measure Cut = 1 - DIVIDE ( [Power With Limit], [Highest Power] )
+		formatString: 0%
+		displayFolder: Limit
+		lineageTag: 98c4fd75-6fcf-54a5-805d-7c74303490a4
+
+	/// Energy that does not fit under the limit and runs later, kWh.
+	measure 'Energy Waiting' = Local.AtLimit ( MAX ( 'Limit Result'[kWh Waiting] ) )
+		formatString: #,0
+		displayFolder: Limit
+		lineageTag: ea46604d-4f46-5ecf-b32d-02fa315883cd
+
+	/// Energy that runs later as a share of the year.
+	measure 'Waiting Share' = DIVIDE ( [Energy Waiting], CALCULATE ( [Energy], REMOVEFILTERS () ) )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Limit
+		lineageTag: 22a67bcb-86c2-554b-858c-559f2bca08c4
+
+	/// Days on which work has to wait.
+	measure 'Days Waiting' = Local.AtLimit ( MAX ( 'Limit Result'[Days Touched] ) )
+		formatString: #,0
+		displayFolder: Limit
+		lineageTag: 2a2fc224-34e6-512b-bb59-660101847b3e
+
+	/// Middle length of a wait, hours.
+	measure 'Usual Wait' = Local.AtLimit ( MAX ( 'Limit Result'[Usual Wait Hours] ) )
+		formatString: 0.0
+		displayFolder: Limit
+		lineageTag: 64c49175-3b4b-5e5f-8a21-e96c9f86671a
+
+	/// Longest time in a row with work waiting, hours.
+	measure 'Longest Wait' = Local.AtLimit ( MAX ( 'Limit Result'[Longest Wait Hours] ) )
+		formatString: 0.0
+		displayFolder: Limit
+		lineageTag: c8dea688-6044-540e-bfac-75a8452fb828
+
+	/// Highest half hour of the month with the limit.
+	measure 'Month Power With Limit' =
+			VAR LimitKw = [Limit Chosen]
+			RETURN
+				CALCULATE ( MAX ( 'Limit Month'[Top kW] ), 'Limit Month'[Limit kW] = LimitKw )
+		formatString: #,0" kW"
+		displayFolder: Limit
+		lineageTag: 55692daa-3f07-5b07-bf3a-664c568b02b7
+
+	/// Day of the highest half hour: of the year, or of the month that is picked.
+	measure 'Top Day' =
+			VAR HighestKw = CALCULATE ( [Power], REMOVEFILTERS ( 'Time of Day' ) )
+			RETURN
+				CALCULATE ( MIN ( 'Half Hour'[Day] ), REMOVEFILTERS ( 'Time of Day' ), 'Half Hour'[kW] = HighestKw )
+		formatString: d mmmm yyyy
+		displayFolder: Limit
+		lineageTag: efd77a21-dbe6-5276-910f-cb207e58649c
+
+	/// Power on the highest day, by half hour.
+	measure 'Day Power' =
+			VAR DayPicked = [Top Day]
+			RETURN
+				CALCULATE ( [Power], 'Half Hour'[Day] = DayPicked )
+		formatString: #,0" kW"
+		displayFolder: Limit
+		lineageTag: ae14ebee-8bb1-5b10-b1bd-338687ca3f43
+
+	/// Power on the highest day when work above the limit waits.
+	measure 'Day Power With Limit' =
+			VAR DayPicked = [Top Day]
+			VAR LimitKw = [Limit Chosen]
+			VAR TimePicked = CALCULATE ( MAX ( 'Half Hour'[Start Time] ), 'Half Hour'[Day] = DayPicked )
+			VAR ChangedKw = CALCULATE ( MAX ( 'Limit Change'[kW After] ), 'Limit Change'[Limit kW] = LimitKw, 'Limit Change'[Start Time] = TimePicked )
+			RETURN
+				COALESCE ( ChangedKw, [Day Power] )
+		formatString: #,0" kW"
+		displayFolder: Limit
+		lineageTag: d76e5141-7718-5591-94c6-80da468878a9
+
+	/// Days on which work has to wait, for the limit on the axis.
+	measure 'Days At Limit' = MAX ( 'Limit Result'[Days Touched] )
+		formatString: #,0
+		displayFolder: Limit
+		lineageTag: 12cd4d49-f950-5d43-8b50-963b48de8d48
+
+	/// Charge for the highest half hour of each month.
+	measure 'Power Charge' = [Rate per kW] * SUMX ( 'Month', [Power] )
+		formatString: """RM""#,0"
+		displayFolder: Cost
+		lineageTag: b064c5e4-48a2-5f7f-9a3b-b396503f25be
+
+	/// Charge for the energy used.
+	measure 'Energy Charge' = [Rate per kWh] * [Energy]
+		formatString: """RM""#,0"
+		displayFolder: Cost
+		lineageTag: fdb20f33-d243-5869-9ebe-e5430be38315
+
+	/// The two charges together.
+	measure Bill = [Power Charge] + [Energy Charge]
+		formatString: """RM""#,0"
+		displayFolder: Cost
+		lineageTag: 1ade4a0f-c49f-5191-88dd-1c2257322d20
+
+	/// Share of the bill set by the highest half hour of each month.
+	measure 'Power Share' = DIVIDE ( [Power Charge], [Bill] )
+		formatString: 0%
+		displayFolder: Cost
+		lineageTag: f412292a-d6d1-551c-b952-cb4b1e9dc152
+
+	/// Saved in a year with the limit. The energy is the same, only later.
+	measure Saving = [Rate per kW] * ( SUMX ( 'Month', [Power] ) - SUMX ( 'Month', [Month Power With Limit] ) )
+		formatString: """RM""#,0"
+		displayFolder: Cost
+		lineageTag: b46501f5-4bc8-5131-aa8c-17cb772f0f65
+
+	/// Saving as a share of the bill.
+	measure 'Saving Share' = DIVIDE ( [Saving], [Bill] )
+		formatString: 0.0%
+		displayFolder: Cost
+		lineageTag: ea31525a-a7c9-5b86-bfee-8af61d451b20
+
+	/// What one kW more in every month's highest half hour costs in a year.
+	measure 'Year of One kW' = [Rate per kW] * Local.Setting ( "Months a year" )
+		formatString: """RM""#,0"
+		displayFolder: Cost
+		lineageTag: 1fc80f93-8c6d-5052-a9ca-9fe57596e3ff
+
+	/// Saved in a year, for the limit on the axis.
+	measure 'Saving At Limit' =
+			VAR LimitKw = MAX ( 'Limit Result'[Limit kW] )
+			RETURN
+				[Rate per kW] * ( SUMX ( 'Month', [Power] ) - SUMX ( 'Month', CALCULATE ( MAX ( 'Limit Month'[Top kW] ), 'Limit Month'[Limit kW] = LimitKw ) ) )
+		formatString: """RM""#,0"
+		displayFolder: Cost
+		lineageTag: e0915bd7-eeeb-5a5f-9349-4bbe4fd4c4a2
+
+	/// Share of the bill set by the highest half hours, at the rates of the country on the row.
+	measure 'Example Share' =
+			VAR PowerPart = MAX ( Example[Per kW] ) * SUMX ( 'Month', [Power] )
+			VAR EnergyPart = MAX ( Example[Per kWh] ) * [Energy]
+			RETURN
+				DIVIDE ( PowerPart, PowerPart + EnergyPart )
+		formatString: 0%
+		displayFolder: Cost
+		lineageTag: dbac6b5c-807d-5a25-9a6e-8947d1f872f3
+
+	/// Headline of the Power page; follows the slider.
+	measure 'Headline Power' = "The plant is near full power for " & FORMAT ( [Near Hours], "#,0" ) & " hours a year. For " & FORMAT ( [Low Share], "0%" ) & " of the time it is almost idle"
+		displayFolder: Headlines
+		lineageTag: f9c2a5fa-7c28-59a2-8626-8b0d44c18b47
+
+	/// When the highest half hour started.
+	measure 'Ref Highest' = FORMAT ( [Highest Time], "d mmmm yyyy, hh:nn" )
+		displayFolder: Card notes
+		lineageTag: 0f03086c-cbfe-552b-b620-09b915fc7e79
+
+	/// What counts as near full power, and on how many days.
+	measure 'Ref Near' = "At or above " & FORMAT ( [Near Share Chosen], "0%" ) & " of the highest, on " & FORMAT ( [Near Days], "0" ) & " days"
+		displayFolder: Card notes
+		lineageTag: 23127fb0-6736-58e6-8418-8a87e0b8d4c0
+
+	/// What counts as almost idle.
+	measure 'Ref Low' = "Below " & Local.Power ( [Low Level] ) & ", " & Local.Setting ( "Almost idle, %" ) & "% of the highest"
+		displayFolder: Card notes
+		lineageTag: 5ef3f080-888c-5cb6-9f87-3783752cd6db
+
+	/// Average against the highest.
+	measure 'Ref Average' = FORMAT ( [Average Share], "0%" ) & " of the highest half hour"
+		displayFolder: Card notes
+		lineageTag: a177bc4b-2886-58cc-b938-f8287185abfd
+
+	/// Lowest power that counts as near full power.
+	measure 'Sub Near' = "Hours at or above " & Local.Power ( [Near Level] )
+		displayFolder: Titles
+		lineageTag: cdb7736f-0563-550d-9a57-ccacc580d2ac
+
+	/// Headline of the Limit page; follows the slider.
+	measure 'Headline Limit' = IF ( [Limit Chosen] >= [Highest Power], "A limit of " & Local.Power ( [Limit Chosen] ) & " is above the highest half hour, so nothing changes. Move the slider", "A limit of " & Local.Power ( [Limit Chosen] ) & " cuts the highest power by " & FORMAT ( [Cut], "0%" ) & ". " & IF ( [Waiting Share] < Local.Setting ( "Smallest share named" ), "Almost none", FORMAT ( [Waiting Share], "0.0%" ) ) & " of the energy waits, usually " & Local.WaitText ( [Usual Wait] ) )
+		displayFolder: Headlines
+		lineageTag: 70760fbb-48d2-538e-af12-6b9b7bc50f66
+
+	/// Highest half hour without a limit.
+	measure 'Ref With Limit' = Local.Power ( [Highest Power] ) & " as measured"
+		displayFolder: Card notes
+		lineageTag: 84a6c01b-ed2f-5da2-9b7b-0f672a0b0a2f
+
+	/// Energy that runs later.
+	measure 'Ref Waiting' = FORMAT ( [Energy Waiting], "#,0" ) & " kWh run later"
+		displayFolder: Card notes
+		lineageTag: c5dcefc6-197b-5155-8c7d-0f15c238c724
+
+	/// Days in the year.
+	measure 'Ref Days' = "Of " & FORMAT ( CALCULATE ( DISTINCTCOUNT ( 'Half Hour'[Day] ), REMOVEFILTERS () ), "0" ) & " days"
+		displayFolder: Card notes
+		lineageTag: 6c439209-846a-52ca-a271-4a0185e087e4
+
+	/// Longest wait in words.
+	measure 'Ref Wait' = IF ( [Longest Wait] = 0, "Nothing waits", "Hours. Longest: " & Local.WaitText ( [Longest Wait] ) )
+		displayFolder: Card notes
+		lineageTag: e48a567a-0a89-594e-a29a-3dd1bb76be6e
+
+	/// The day on the chart.
+	measure 'Sub Day' = "kW by half hour on " & FORMAT ( [Top Day], "d mmmm yyyy" )
+		displayFolder: Titles
+		lineageTag: 434a3ff5-cf4f-516b-8cc1-698275b8d058
+
+	/// Headline of the Cost page; follows the three sliders.
+	measure 'Headline Cost' = "At these rates, 12 half hours set " & FORMAT ( [Power Share], "0%" ) & " of the yearly bill. " & IF ( [Limit Chosen] >= [Highest Power], "This limit saves nothing", "A limit of " & Local.Power ( [Limit Chosen] ) & " saves " & FORMAT ( [Saving Share], "0.0%" ) )
+		displayFolder: Headlines
+		lineageTag: 087f01d5-b359-5dd1-afa1-2d15eca75845
+
+	/// Energy part of the bill.
+	measure 'Ref Bill' = Local.Ringgit ( [Energy Charge] ) & " of it for energy"
+		displayFolder: Card notes
+		lineageTag: 90cdb3d5-5f99-54b5-97c3-e66e52c41ced
+
+	/// Share of the bill set by the highest half hours.
+	measure 'Ref Power Charge' = FORMAT ( [Power Share], "0%" ) & " of the bill, one half hour a month"
+		displayFolder: Card notes
+		lineageTag: ddbb7cca-526e-58c4-b0bd-d165a9691be0
+
+	/// Saving against the bill.
+	measure 'Ref Saving' = FORMAT ( [Saving Share], "0.0%" ) & " of the bill, limit " & Local.Power ( [Limit Chosen] )
+		displayFolder: Card notes
+		lineageTag: e9e700d8-39c9-52ef-ba49-416e33bb7aaf
+
+	/// Energy that costs the same as one kW for a year.
+	measure 'Ref One kW' = "The price of " & FORMAT ( DIVIDE ( [Year of One kW], [Rate per kWh] ), "#,0" ) & " kWh"
+		displayFolder: Card notes
+		lineageTag: 3e0628c8-4873-5276-85de-3a3a6db1d6e1
+
+	/// From the design system: ink.
+	measure 'Colour Quiet' = "#1E1F22" // dax-ok: STATIC_TEXT a palette colour
+		isHidden
+		displayFolder: Colours
+		lineageTag: dda047bf-4cee-5adb-a52f-7c6a7c64f55d
+
+	/// From the design system: ink_3.
+	measure 'Colour Bar' = "#747982" // dax-ok: STATIC_TEXT a palette colour
+		isHidden
+		displayFolder: Colours
+		lineageTag: 8ca0eca1-557e-51ee-abb6-dec847aa1ef0
+
+	/// From the design system: ink_2.
+	measure 'Colour Muted' = "#51555C" // dax-ok: STATIC_TEXT a palette colour
+		isHidden
+		displayFolder: Colours
+		lineageTag: 724fae3a-ce07-5a5a-b112-1294aac2f51b
+
+	/// From the design system: anchor.
+	measure 'Colour Accent' = "#2F6DA8" // dax-ok: STATIC_TEXT a palette colour
+		isHidden
+		displayFolder: Colours
+		lineageTag: 56fc1b90-5b10-5d1d-a77a-8b381032fb67
+
+	column Blank
+		dataType: string
+		isHidden
+		lineageTag: 79bfbe17-4359-54c9-8563-326318b4dbd7
+		summarizeBy: none
+		sourceColumn: Blank
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Result = #table(type table [Blank = text], {})
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

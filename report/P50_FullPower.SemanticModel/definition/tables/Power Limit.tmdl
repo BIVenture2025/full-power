@@ -1,0 +1,24 @@
+/// The power limit in kW. Set by a slider.
+table 'Power Limit'
+	lineageTag: 5a0c7d89-e9d9-5f99-ad50-bedd2462055e
+
+	column 'Power Limit'
+		dataType: int64
+		formatString: #,0
+		lineageTag: dd0fa393-0ec9-5bf5-a8a3-e8297eea4e3d
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Power Limit' = calculated
+		mode: import
+		source = GENERATESERIES ( 250, 600, 25 )
+
+	annotation PBI_Id = a32bbf8c86c650e39d0961fe2f09f883
+

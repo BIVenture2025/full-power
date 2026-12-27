@@ -1,0 +1,3484 @@
+{
+ "facts": [
+  {
+   "id": "highest",
+   "dax": "[Highest Power]",
+   "value": 587.16,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "average",
+   "dax": "[Average Power]",
+   "value": 109.54757,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "energy",
+   "dax": "[Energy]",
+   "value": 959636.71,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "low share",
+   "dax": "[Low Share]",
+   "value": 0.600285,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "hours",
+   "dax": "[Hours]",
+   "value": 8760.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "top day",
+   "dax": "INT ( [Top Day] )",
+   "value": 43426.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near 50",
+   "dax": "CALCULATE ( [Near Hours], 'Near Share'[Near Share] = 50 )",
+   "value": 1012.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near days 50",
+   "dax": "CALCULATE ( [Near Days], 'Near Share'[Near Share] = 50 )",
+   "value": 215.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near 55",
+   "dax": "CALCULATE ( [Near Hours], 'Near Share'[Near Share] = 55 )",
+   "value": 835.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near days 55",
+   "dax": "CALCULATE ( [Near Days], 'Near Share'[Near Share] = 55 )",
+   "value": 198.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near 60",
+   "dax": "CALCULATE ( [Near Hours], 'Near Share'[Near Share] = 60 )",
+   "value": 648.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near days 60",
+   "dax": "CALCULATE ( [Near Days], 'Near Share'[Near Share] = 60 )",
+   "value": 178.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near 65",
+   "dax": "CALCULATE ( [Near Hours], 'Near Share'[Near Share] = 65 )",
+   "value": 469.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near days 65",
+   "dax": "CALCULATE ( [Near Days], 'Near Share'[Near Share] = 65 )",
+   "value": 159.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near 70",
+   "dax": "CALCULATE ( [Near Hours], 'Near Share'[Near Share] = 70 )",
+   "value": 302.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near days 70",
+   "dax": "CALCULATE ( [Near Days], 'Near Share'[Near Share] = 70 )",
+   "value": 135.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near 75",
+   "dax": "CALCULATE ( [Near Hours], 'Near Share'[Near Share] = 75 )",
+   "value": 167.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near days 75",
+   "dax": "CALCULATE ( [Near Days], 'Near Share'[Near Share] = 75 )",
+   "value": 90.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near 80",
+   "dax": "CALCULATE ( [Near Hours], 'Near Share'[Near Share] = 80 )",
+   "value": 78.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near days 80",
+   "dax": "CALCULATE ( [Near Days], 'Near Share'[Near Share] = 80 )",
+   "value": 56.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near 85",
+   "dax": "CALCULATE ( [Near Hours], 'Near Share'[Near Share] = 85 )",
+   "value": 27.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near days 85",
+   "dax": "CALCULATE ( [Near Days], 'Near Share'[Near Share] = 85 )",
+   "value": 25.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near 90",
+   "dax": "CALCULATE ( [Near Hours], 'Near Share'[Near Share] = 90 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near days 90",
+   "dax": "CALCULATE ( [Near Days], 'Near Share'[Near Share] = 90 )",
+   "value": 11.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near 95",
+   "dax": "CALCULATE ( [Near Hours], 'Near Share'[Near Share] = 95 )",
+   "value": 1.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near days 95",
+   "dax": "CALCULATE ( [Near Days], 'Near Share'[Near Share] = 95 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near month 1",
+   "dax": "CALCULATE ( [Near Hours], 'Month'[Month Number] = 1 )",
+   "value": 44.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "top month 1",
+   "dax": "CALCULATE ( [Power], 'Month'[Month Number] = 1 )",
+   "value": 578.66,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near month 2",
+   "dax": "CALCULATE ( [Near Hours], 'Month'[Month Number] = 2 )",
+   "value": 7.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "top month 2",
+   "dax": "CALCULATE ( [Power], 'Month'[Month Number] = 2 )",
+   "value": 524.16,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near month 3",
+   "dax": "CALCULATE ( [Near Hours], 'Month'[Month Number] = 3 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "top month 3",
+   "dax": "CALCULATE ( [Power], 'Month'[Month Number] = 3 )",
+   "value": 548.42,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near month 4",
+   "dax": "CALCULATE ( [Near Hours], 'Month'[Month Number] = 4 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "top month 4",
+   "dax": "CALCULATE ( [Power], 'Month'[Month Number] = 4 )",
+   "value": 478.3,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near month 5",
+   "dax": "CALCULATE ( [Near Hours], 'Month'[Month Number] = 5 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "top month 5",
+   "dax": "CALCULATE ( [Power], 'Month'[Month Number] = 5 )",
+   "value": 495.42,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near month 6",
+   "dax": "CALCULATE ( [Near Hours], 'Month'[Month Number] = 6 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "top month 6",
+   "dax": "CALCULATE ( [Power], 'Month'[Month Number] = 6 )",
+   "value": 483.4,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near month 7",
+   "dax": "CALCULATE ( [Near Hours], 'Month'[Month Number] = 7 )",
+   "value": 0.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "top month 7",
+   "dax": "CALCULATE ( [Power], 'Month'[Month Number] = 7 )",
+   "value": 478.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near month 8",
+   "dax": "CALCULATE ( [Near Hours], 'Month'[Month Number] = 8 )",
+   "value": 1.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "top month 8",
+   "dax": "CALCULATE ( [Power], 'Month'[Month Number] = 8 )",
+   "value": 476.92,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near month 9",
+   "dax": "CALCULATE ( [Near Hours], 'Month'[Month Number] = 9 )",
+   "value": 1.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "top month 9",
+   "dax": "CALCULATE ( [Power], 'Month'[Month Number] = 9 )",
+   "value": 498.16,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near month 10",
+   "dax": "CALCULATE ( [Near Hours], 'Month'[Month Number] = 10 )",
+   "value": 2.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "top month 10",
+   "dax": "CALCULATE ( [Power], 'Month'[Month Number] = 10 )",
+   "value": 509.98,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near month 11",
+   "dax": "CALCULATE ( [Near Hours], 'Month'[Month Number] = 11 )",
+   "value": 7.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "top month 11",
+   "dax": "CALCULATE ( [Power], 'Month'[Month Number] = 11 )",
+   "value": 587.16,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "near month 12",
+   "dax": "CALCULATE ( [Near Hours], 'Month'[Month Number] = 12 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "top month 12",
+   "dax": "CALCULATE ( [Power], 'Month'[Month Number] = 12 )",
+   "value": 531.64,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "band 0",
+   "dax": "CALCULATE ( [Band Hours], 'Power Band'[From %] = 0 )",
+   "value": 5258.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "band 10",
+   "dax": "CALCULATE ( [Band Hours], 'Power Band'[From %] = 10 )",
+   "value": 181.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "band 20",
+   "dax": "CALCULATE ( [Band Hours], 'Power Band'[From %] = 20 )",
+   "value": 650.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "band 30",
+   "dax": "CALCULATE ( [Band Hours], 'Power Band'[From %] = 30 )",
+   "value": 968.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "band 40",
+   "dax": "CALCULATE ( [Band Hours], 'Power Band'[From %] = 40 )",
+   "value": 689.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "band 50",
+   "dax": "CALCULATE ( [Band Hours], 'Power Band'[From %] = 50 )",
+   "value": 364.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "band 60",
+   "dax": "CALCULATE ( [Band Hours], 'Power Band'[From %] = 60 )",
+   "value": 345.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "band 70",
+   "dax": "CALCULATE ( [Band Hours], 'Power Band'[From %] = 70 )",
+   "value": 224.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "band 80",
+   "dax": "CALCULATE ( [Band Hours], 'Power Band'[From %] = 80 )",
+   "value": 71.5,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "band 90",
+   "dax": "CALCULATE ( [Band Hours], 'Power Band'[From %] = 90 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 0",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 0 )",
+   "value": 31.742069,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 0",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 0 )",
+   "value": 30.216731,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 1",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 1 )",
+   "value": 20.705785,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 1",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 1 )",
+   "value": 21.38375,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 2",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 2 )",
+   "value": 17.687893,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 2",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 2 )",
+   "value": 17.568269,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 3",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 3 )",
+   "value": 17.288352,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 3",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 3 )",
+   "value": 17.6625,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 4",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 4 )",
+   "value": 16.982989,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 4",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 4 )",
+   "value": 17.684904,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 5",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 5 )",
+   "value": 17.182184,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 5",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 5 )",
+   "value": 16.209519,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 6",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 6 )",
+   "value": 17.292874,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 6",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 6 )",
+   "value": 16.175673,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 7",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 7 )",
+   "value": 21.461034,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 7",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 7 )",
+   "value": 15.543462,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 8",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 8 )",
+   "value": 248.146475,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 8",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 8 )",
+   "value": 94.401731,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 9",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 9 )",
+   "value": 281.618084,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 9",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 9 )",
+   "value": 104.815192,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 10",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 10 )",
+   "value": 270.310498,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 10",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 10 )",
+   "value": 106.610673,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 11",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 11 )",
+   "value": 273.891839,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 11",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 11 )",
+   "value": 96.944712,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 12",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 12 )",
+   "value": 32.053602,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 12",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 12 )",
+   "value": 19.256827,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 13",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 13 )",
+   "value": 250.667011,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 13",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 13 )",
+   "value": 94.986635,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 14",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 14 )",
+   "value": 271.172414,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 14",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 14 )",
+   "value": 105.762019,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 15",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 15 )",
+   "value": 267.80659,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 15",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 15 )",
+   "value": 106.354904,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 16",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 16 )",
+   "value": 271.454061,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 16",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 16 )",
+   "value": 87.545385,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 17",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 17 )",
+   "value": 198.327893,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 17",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 17 )",
+   "value": 27.5925,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 18",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 18 )",
+   "value": 193.167625,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 18",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 18 )",
+   "value": 24.862981,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 19",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 19 )",
+   "value": 203.648314,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 19",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 19 )",
+   "value": 24.016923,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 20",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 20 )",
+   "value": 178.863793,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 20",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 20 )",
+   "value": 23.120673,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 21",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 21 )",
+   "value": 49.727126,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 21",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 21 )",
+   "value": 20.651635,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 22",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 22 )",
+   "value": 39.244215,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 22",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 22 )",
+   "value": 19.094615,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekday Power 23",
+   "dax": "CALCULATE ( [Weekday Power], Hour[Hour Number] = 23 )",
+   "value": 37.531073,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Weekend Power 23",
+   "dax": "CALCULATE ( [Weekend Power], Hour[Hour Number] = 23 )",
+   "value": 17.841154,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "250 Power With Limit",
+   "dax": "CALCULATE ( [Power With Limit], 'Power Limit'[Power Limit] = 250 )",
+   "value": 250.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "250 Energy Waiting",
+   "dax": "CALCULATE ( [Energy Waiting], 'Power Limit'[Power Limit] = 250 )",
+   "value": 141438.19,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "250 Waiting Share",
+   "dax": "CALCULATE ( [Waiting Share], 'Power Limit'[Power Limit] = 250 )",
+   "value": 0.147387,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "250 Days Waiting",
+   "dax": "CALCULATE ( [Days Waiting], 'Power Limit'[Power Limit] = 250 )",
+   "value": 264.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "250 Usual Wait",
+   "dax": "CALCULATE ( [Usual Wait], 'Power Limit'[Power Limit] = 250 )",
+   "value": 3.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "250 Longest Wait",
+   "dax": "CALCULATE ( [Longest Wait], 'Power Limit'[Power Limit] = 250 )",
+   "value": 76.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "250 Saving",
+   "dax": "CALCULATE ( [Saving], 'Power Limit'[Power Limit] = 250 )",
+   "value": 283929.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "250 Saving Share",
+   "dax": "CALCULATE ( [Saving Share], 'Power Limit'[Power Limit] = 250 )",
+   "value": 0.338487,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "250 axis days",
+   "dax": "CALCULATE ( [Days At Limit], 'Limit Result'[Limit kW] = 250 )",
+   "value": 264.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "250 axis saving",
+   "dax": "CALCULATE ( [Saving At Limit], 'Limit Result'[Limit kW] = 250 )",
+   "value": 283929.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "275 Power With Limit",
+   "dax": "CALCULATE ( [Power With Limit], 'Power Limit'[Power Limit] = 275 )",
+   "value": 275.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "275 Energy Waiting",
+   "dax": "CALCULATE ( [Energy Waiting], 'Power Limit'[Power Limit] = 275 )",
+   "value": 108921.27,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "275 Waiting Share",
+   "dax": "CALCULATE ( [Waiting Share], 'Power Limit'[Power Limit] = 275 )",
+   "value": 0.113503,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "275 Days Waiting",
+   "dax": "CALCULATE ( [Days Waiting], 'Power Limit'[Power Limit] = 275 )",
+   "value": 237.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "275 Usual Wait",
+   "dax": "CALCULATE ( [Usual Wait], 'Power Limit'[Power Limit] = 275 )",
+   "value": 3.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "275 Longest Wait",
+   "dax": "CALCULATE ( [Longest Wait], 'Power Limit'[Power Limit] = 275 )",
+   "value": 69.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "275 Saving",
+   "dax": "CALCULATE ( [Saving], 'Power Limit'[Power Limit] = 275 )",
+   "value": 257229.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "275 Saving Share",
+   "dax": "CALCULATE ( [Saving Share], 'Power Limit'[Power Limit] = 275 )",
+   "value": 0.306656,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "275 axis days",
+   "dax": "CALCULATE ( [Days At Limit], 'Limit Result'[Limit kW] = 275 )",
+   "value": 237.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "275 axis saving",
+   "dax": "CALCULATE ( [Saving At Limit], 'Limit Result'[Limit kW] = 275 )",
+   "value": 257229.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "300 Power With Limit",
+   "dax": "CALCULATE ( [Power With Limit], 'Power Limit'[Power Limit] = 300 )",
+   "value": 300.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "300 Energy Waiting",
+   "dax": "CALCULATE ( [Energy Waiting], 'Power Limit'[Power Limit] = 300 )",
+   "value": 82481.89,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "300 Waiting Share",
+   "dax": "CALCULATE ( [Waiting Share], 'Power Limit'[Power Limit] = 300 )",
+   "value": 0.085951,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 Days Waiting",
+   "dax": "CALCULATE ( [Days Waiting], 'Power Limit'[Power Limit] = 300 )",
+   "value": 210.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "300 Usual Wait",
+   "dax": "CALCULATE ( [Usual Wait], 'Power Limit'[Power Limit] = 300 )",
+   "value": 2.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "300 Longest Wait",
+   "dax": "CALCULATE ( [Longest Wait], 'Power Limit'[Power Limit] = 300 )",
+   "value": 58.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "300 Saving",
+   "dax": "CALCULATE ( [Saving], 'Power Limit'[Power Limit] = 300 )",
+   "value": 230529.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "300 Saving Share",
+   "dax": "CALCULATE ( [Saving Share], 'Power Limit'[Power Limit] = 300 )",
+   "value": 0.274826,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 axis days",
+   "dax": "CALCULATE ( [Days At Limit], 'Limit Result'[Limit kW] = 300 )",
+   "value": 210.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 axis saving",
+   "dax": "CALCULATE ( [Saving At Limit], 'Limit Result'[Limit kW] = 300 )",
+   "value": 230529.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "300 month 1",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 1 )",
+   "value": 300.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "300 month 2",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 2 )",
+   "value": 300.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "300 month 3",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 3 )",
+   "value": 300.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "300 month 4",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 4 )",
+   "value": 300.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "300 month 5",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 5 )",
+   "value": 300.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "300 month 6",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 6 )",
+   "value": 300.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "300 month 7",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 7 )",
+   "value": 300.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "300 month 8",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 8 )",
+   "value": 300.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "300 month 9",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 9 )",
+   "value": 300.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "300 month 10",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 10 )",
+   "value": 300.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "300 month 11",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 11 )",
+   "value": 300.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "300 month 12",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 12 )",
+   "value": 300.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/16",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 16 )",
+   "value": 235.88,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/16 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 16 )",
+   "value": 235.88,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/19",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 19 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/19 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 19 )",
+   "value": 280.08,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/22",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 22 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/22 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 22 )",
+   "value": 549.94,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/25",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 25 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/25 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 25 )",
+   "value": 34.34,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/28",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 28 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/28 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 28 )",
+   "value": 430.84,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/31",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 31 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/31 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 31 )",
+   "value": 496.3,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/34",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 34 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/34 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 34 )",
+   "value": 519.76,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/37",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 37 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/37 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 37 )",
+   "value": 517.98,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/40",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 40 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/40 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 40 )",
+   "value": 452.1,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/43",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 43 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 1/43 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 43 )",
+   "value": 252.14,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/16",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 16 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/16 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 16 )",
+   "value": 329.4,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/19",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 19 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/19 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 19 )",
+   "value": 354.88,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/22",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 22 )",
+   "value": 218.56,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/22 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 22 )",
+   "value": 190.72,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/25",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 25 )",
+   "value": 20.24,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/25 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 25 )",
+   "value": 20.24,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/28",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 28 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/28 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 28 )",
+   "value": 340.04,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/31",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 31 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/31 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 31 )",
+   "value": 302.84,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/34",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 34 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/34 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 34 )",
+   "value": 362.88,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/37",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 37 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/37 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 37 )",
+   "value": 15.4,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/40",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 40 )",
+   "value": 14.98,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/40 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 40 )",
+   "value": 14.98,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/43",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 43 )",
+   "value": 15.28,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 6/43 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 43 )",
+   "value": 15.28,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/16",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 16 )",
+   "value": 285.98,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/16 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 16 )",
+   "value": 285.98,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/19",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 19 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/19 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 19 )",
+   "value": 587.16,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/22",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 22 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/22 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 22 )",
+   "value": 462.44,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/25",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 25 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/25 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 25 )",
+   "value": 26.34,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/28",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 28 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/28 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 28 )",
+   "value": 353.66,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/31",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 31 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/31 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 31 )",
+   "value": 320.34,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/34",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 34 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/34 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 34 )",
+   "value": 208.38,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/37",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 37 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/37 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 37 )",
+   "value": 300.32,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/40",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 40 )",
+   "value": 300.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/40 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 40 )",
+   "value": 295.48,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/43",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 300, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 43 )",
+   "value": 183.64,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "300 day 11/43 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 43 )",
+   "value": 16.28,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "325 Power With Limit",
+   "dax": "CALCULATE ( [Power With Limit], 'Power Limit'[Power Limit] = 325 )",
+   "value": 325.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "325 Energy Waiting",
+   "dax": "CALCULATE ( [Energy Waiting], 'Power Limit'[Power Limit] = 325 )",
+   "value": 60048.9,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "325 Waiting Share",
+   "dax": "CALCULATE ( [Waiting Share], 'Power Limit'[Power Limit] = 325 )",
+   "value": 0.062575,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "325 Days Waiting",
+   "dax": "CALCULATE ( [Days Waiting], 'Power Limit'[Power Limit] = 325 )",
+   "value": 197.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "325 Usual Wait",
+   "dax": "CALCULATE ( [Usual Wait], 'Power Limit'[Power Limit] = 325 )",
+   "value": 2.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "325 Longest Wait",
+   "dax": "CALCULATE ( [Longest Wait], 'Power Limit'[Power Limit] = 325 )",
+   "value": 47.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "325 Saving",
+   "dax": "CALCULATE ( [Saving], 'Power Limit'[Power Limit] = 325 )",
+   "value": 203829.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "325 Saving Share",
+   "dax": "CALCULATE ( [Saving Share], 'Power Limit'[Power Limit] = 325 )",
+   "value": 0.242995,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "325 axis days",
+   "dax": "CALCULATE ( [Days At Limit], 'Limit Result'[Limit kW] = 325 )",
+   "value": 197.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "325 axis saving",
+   "dax": "CALCULATE ( [Saving At Limit], 'Limit Result'[Limit kW] = 325 )",
+   "value": 203829.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "350 Power With Limit",
+   "dax": "CALCULATE ( [Power With Limit], 'Power Limit'[Power Limit] = 350 )",
+   "value": 350.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "350 Energy Waiting",
+   "dax": "CALCULATE ( [Energy Waiting], 'Power Limit'[Power Limit] = 350 )",
+   "value": 41596.86,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "350 Waiting Share",
+   "dax": "CALCULATE ( [Waiting Share], 'Power Limit'[Power Limit] = 350 )",
+   "value": 0.043346,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "350 Days Waiting",
+   "dax": "CALCULATE ( [Days Waiting], 'Power Limit'[Power Limit] = 350 )",
+   "value": 181.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "350 Usual Wait",
+   "dax": "CALCULATE ( [Usual Wait], 'Power Limit'[Power Limit] = 350 )",
+   "value": 1.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "350 Longest Wait",
+   "dax": "CALCULATE ( [Longest Wait], 'Power Limit'[Power Limit] = 350 )",
+   "value": 18.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "350 Saving",
+   "dax": "CALCULATE ( [Saving], 'Power Limit'[Power Limit] = 350 )",
+   "value": 177129.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "350 Saving Share",
+   "dax": "CALCULATE ( [Saving Share], 'Power Limit'[Power Limit] = 350 )",
+   "value": 0.211165,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "350 axis days",
+   "dax": "CALCULATE ( [Days At Limit], 'Limit Result'[Limit kW] = 350 )",
+   "value": 181.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "350 axis saving",
+   "dax": "CALCULATE ( [Saving At Limit], 'Limit Result'[Limit kW] = 350 )",
+   "value": 177129.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "375 Power With Limit",
+   "dax": "CALCULATE ( [Power With Limit], 'Power Limit'[Power Limit] = 375 )",
+   "value": 375.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "375 Energy Waiting",
+   "dax": "CALCULATE ( [Energy Waiting], 'Power Limit'[Power Limit] = 375 )",
+   "value": 26952.72,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "375 Waiting Share",
+   "dax": "CALCULATE ( [Waiting Share], 'Power Limit'[Power Limit] = 375 )",
+   "value": 0.028086,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "375 Days Waiting",
+   "dax": "CALCULATE ( [Days Waiting], 'Power Limit'[Power Limit] = 375 )",
+   "value": 163.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "375 Usual Wait",
+   "dax": "CALCULATE ( [Usual Wait], 'Power Limit'[Power Limit] = 375 )",
+   "value": 1.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "375 Longest Wait",
+   "dax": "CALCULATE ( [Longest Wait], 'Power Limit'[Power Limit] = 375 )",
+   "value": 15.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "375 Saving",
+   "dax": "CALCULATE ( [Saving], 'Power Limit'[Power Limit] = 375 )",
+   "value": 150429.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "375 Saving Share",
+   "dax": "CALCULATE ( [Saving Share], 'Power Limit'[Power Limit] = 375 )",
+   "value": 0.179335,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "375 axis days",
+   "dax": "CALCULATE ( [Days At Limit], 'Limit Result'[Limit kW] = 375 )",
+   "value": 163.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "375 axis saving",
+   "dax": "CALCULATE ( [Saving At Limit], 'Limit Result'[Limit kW] = 375 )",
+   "value": 150429.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "400 Power With Limit",
+   "dax": "CALCULATE ( [Power With Limit], 'Power Limit'[Power Limit] = 400 )",
+   "value": 400.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "400 Energy Waiting",
+   "dax": "CALCULATE ( [Energy Waiting], 'Power Limit'[Power Limit] = 400 )",
+   "value": 15984.64,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "400 Waiting Share",
+   "dax": "CALCULATE ( [Waiting Share], 'Power Limit'[Power Limit] = 400 )",
+   "value": 0.016657,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "400 Days Waiting",
+   "dax": "CALCULATE ( [Days Waiting], 'Power Limit'[Power Limit] = 400 )",
+   "value": 145.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "400 Usual Wait",
+   "dax": "CALCULATE ( [Usual Wait], 'Power Limit'[Power Limit] = 400 )",
+   "value": 1.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "400 Longest Wait",
+   "dax": "CALCULATE ( [Longest Wait], 'Power Limit'[Power Limit] = 400 )",
+   "value": 11.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "400 Saving",
+   "dax": "CALCULATE ( [Saving], 'Power Limit'[Power Limit] = 400 )",
+   "value": 123729.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "400 Saving Share",
+   "dax": "CALCULATE ( [Saving Share], 'Power Limit'[Power Limit] = 400 )",
+   "value": 0.147504,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "400 axis days",
+   "dax": "CALCULATE ( [Days At Limit], 'Limit Result'[Limit kW] = 400 )",
+   "value": 145.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "400 axis saving",
+   "dax": "CALCULATE ( [Saving At Limit], 'Limit Result'[Limit kW] = 400 )",
+   "value": 123729.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "425 Power With Limit",
+   "dax": "CALCULATE ( [Power With Limit], 'Power Limit'[Power Limit] = 425 )",
+   "value": 425.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "425 Energy Waiting",
+   "dax": "CALCULATE ( [Energy Waiting], 'Power Limit'[Power Limit] = 425 )",
+   "value": 8618.11,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "425 Waiting Share",
+   "dax": "CALCULATE ( [Waiting Share], 'Power Limit'[Power Limit] = 425 )",
+   "value": 0.008981,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "425 Days Waiting",
+   "dax": "CALCULATE ( [Days Waiting], 'Power Limit'[Power Limit] = 425 )",
+   "value": 115.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "425 Usual Wait",
+   "dax": "CALCULATE ( [Usual Wait], 'Power Limit'[Power Limit] = 425 )",
+   "value": 0.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "425 Longest Wait",
+   "dax": "CALCULATE ( [Longest Wait], 'Power Limit'[Power Limit] = 425 )",
+   "value": 8.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "425 Saving",
+   "dax": "CALCULATE ( [Saving], 'Power Limit'[Power Limit] = 425 )",
+   "value": 97029.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "425 Saving Share",
+   "dax": "CALCULATE ( [Saving Share], 'Power Limit'[Power Limit] = 425 )",
+   "value": 0.115674,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "425 axis days",
+   "dax": "CALCULATE ( [Days At Limit], 'Limit Result'[Limit kW] = 425 )",
+   "value": 115.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "425 axis saving",
+   "dax": "CALCULATE ( [Saving At Limit], 'Limit Result'[Limit kW] = 425 )",
+   "value": 97029.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "450 Power With Limit",
+   "dax": "CALCULATE ( [Power With Limit], 'Power Limit'[Power Limit] = 450 )",
+   "value": 450.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "450 Energy Waiting",
+   "dax": "CALCULATE ( [Energy Waiting], 'Power Limit'[Power Limit] = 450 )",
+   "value": 4139.34,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "450 Waiting Share",
+   "dax": "CALCULATE ( [Waiting Share], 'Power Limit'[Power Limit] = 450 )",
+   "value": 0.004313,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 Days Waiting",
+   "dax": "CALCULATE ( [Days Waiting], 'Power Limit'[Power Limit] = 450 )",
+   "value": 80.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "450 Usual Wait",
+   "dax": "CALCULATE ( [Usual Wait], 'Power Limit'[Power Limit] = 450 )",
+   "value": 0.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "450 Longest Wait",
+   "dax": "CALCULATE ( [Longest Wait], 'Power Limit'[Power Limit] = 450 )",
+   "value": 6.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "450 Saving",
+   "dax": "CALCULATE ( [Saving], 'Power Limit'[Power Limit] = 450 )",
+   "value": 70329.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "450 Saving Share",
+   "dax": "CALCULATE ( [Saving Share], 'Power Limit'[Power Limit] = 450 )",
+   "value": 0.083843,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 axis days",
+   "dax": "CALCULATE ( [Days At Limit], 'Limit Result'[Limit kW] = 450 )",
+   "value": 80.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 axis saving",
+   "dax": "CALCULATE ( [Saving At Limit], 'Limit Result'[Limit kW] = 450 )",
+   "value": 70329.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "450 month 1",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 1 )",
+   "value": 450.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "450 month 2",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 2 )",
+   "value": 450.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "450 month 3",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 3 )",
+   "value": 450.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "450 month 4",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 4 )",
+   "value": 450.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "450 month 5",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 5 )",
+   "value": 450.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "450 month 6",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 6 )",
+   "value": 450.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "450 month 7",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 7 )",
+   "value": 450.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "450 month 8",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 8 )",
+   "value": 450.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "450 month 9",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 9 )",
+   "value": 450.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "450 month 10",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 10 )",
+   "value": 450.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "450 month 11",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 11 )",
+   "value": 450.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "450 month 12",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 12 )",
+   "value": 450.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/16",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 16 )",
+   "value": 235.88,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/16 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 16 )",
+   "value": 235.88,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/19",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 19 )",
+   "value": 280.08,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/19 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 19 )",
+   "value": 280.08,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/22",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 22 )",
+   "value": 450.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/22 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 22 )",
+   "value": 549.94,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/25",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 25 )",
+   "value": 41.02,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/25 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 25 )",
+   "value": 34.34,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/28",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 28 )",
+   "value": 430.84,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/28 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 28 )",
+   "value": 430.84,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/31",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 31 )",
+   "value": 450.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/31 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 31 )",
+   "value": 496.3,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/34",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 34 )",
+   "value": 450.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/34 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 34 )",
+   "value": 519.76,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/37",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 37 )",
+   "value": 450.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/37 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 37 )",
+   "value": 517.98,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/40",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 40 )",
+   "value": 450.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/40 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 40 )",
+   "value": 452.1,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/43",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 43 )",
+   "value": 252.14,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 1/43 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 43 )",
+   "value": 252.14,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/16",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 16 )",
+   "value": 329.4,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/16 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 16 )",
+   "value": 329.4,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/19",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 19 )",
+   "value": 354.88,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/19 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 19 )",
+   "value": 354.88,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/22",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 22 )",
+   "value": 190.72,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/22 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 22 )",
+   "value": 190.72,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/25",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 25 )",
+   "value": 20.24,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/25 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 25 )",
+   "value": 20.24,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/28",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 28 )",
+   "value": 340.04,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/28 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 28 )",
+   "value": 340.04,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/31",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 31 )",
+   "value": 302.84,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/31 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 31 )",
+   "value": 302.84,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/34",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 34 )",
+   "value": 396.28,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/34 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 34 )",
+   "value": 362.88,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/37",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 37 )",
+   "value": 15.4,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/37 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 37 )",
+   "value": 15.4,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/40",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 40 )",
+   "value": 14.98,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/40 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 40 )",
+   "value": 14.98,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/43",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 43 )",
+   "value": 15.28,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 6/43 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 43 )",
+   "value": 15.28,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/16",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 16 )",
+   "value": 285.98,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/16 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 16 )",
+   "value": 285.98,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/19",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 19 )",
+   "value": 450.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/19 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 19 )",
+   "value": 587.16,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/22",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 22 )",
+   "value": 450.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/22 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 22 )",
+   "value": 462.44,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/25",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 25 )",
+   "value": 26.34,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/25 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 25 )",
+   "value": 26.34,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/28",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 28 )",
+   "value": 353.66,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/28 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 28 )",
+   "value": 353.66,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/31",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 31 )",
+   "value": 320.34,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/31 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 31 )",
+   "value": 320.34,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/34",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 34 )",
+   "value": 208.38,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/34 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 34 )",
+   "value": 208.38,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/37",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 37 )",
+   "value": 300.32,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/37 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 37 )",
+   "value": 300.32,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/40",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 40 )",
+   "value": 295.48,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/40 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 40 )",
+   "value": 295.48,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/43",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 450, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 43 )",
+   "value": 16.28,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "450 day 11/43 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 43 )",
+   "value": 16.28,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "475 Power With Limit",
+   "dax": "CALCULATE ( [Power With Limit], 'Power Limit'[Power Limit] = 475 )",
+   "value": 475.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "475 Energy Waiting",
+   "dax": "CALCULATE ( [Energy Waiting], 'Power Limit'[Power Limit] = 475 )",
+   "value": 1724.84,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "475 Waiting Share",
+   "dax": "CALCULATE ( [Waiting Share], 'Power Limit'[Power Limit] = 475 )",
+   "value": 0.001797,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "475 Days Waiting",
+   "dax": "CALCULATE ( [Days Waiting], 'Power Limit'[Power Limit] = 475 )",
+   "value": 45.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "475 Usual Wait",
+   "dax": "CALCULATE ( [Usual Wait], 'Power Limit'[Power Limit] = 475 )",
+   "value": 0.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "475 Longest Wait",
+   "dax": "CALCULATE ( [Longest Wait], 'Power Limit'[Power Limit] = 475 )",
+   "value": 4.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "475 Saving",
+   "dax": "CALCULATE ( [Saving], 'Power Limit'[Power Limit] = 475 )",
+   "value": 43629.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "475 Saving Share",
+   "dax": "CALCULATE ( [Saving Share], 'Power Limit'[Power Limit] = 475 )",
+   "value": 0.052013,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "475 axis days",
+   "dax": "CALCULATE ( [Days At Limit], 'Limit Result'[Limit kW] = 475 )",
+   "value": 45.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "475 axis saving",
+   "dax": "CALCULATE ( [Saving At Limit], 'Limit Result'[Limit kW] = 475 )",
+   "value": 43629.58,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "500 Power With Limit",
+   "dax": "CALCULATE ( [Power With Limit], 'Power Limit'[Power Limit] = 500 )",
+   "value": 500.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "500 Energy Waiting",
+   "dax": "CALCULATE ( [Energy Waiting], 'Power Limit'[Power Limit] = 500 )",
+   "value": 633.58,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "500 Waiting Share",
+   "dax": "CALCULATE ( [Waiting Share], 'Power Limit'[Power Limit] = 500 )",
+   "value": 0.00066,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 Days Waiting",
+   "dax": "CALCULATE ( [Days Waiting], 'Power Limit'[Power Limit] = 500 )",
+   "value": 24.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "500 Usual Wait",
+   "dax": "CALCULATE ( [Usual Wait], 'Power Limit'[Power Limit] = 500 )",
+   "value": 0.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "500 Longest Wait",
+   "dax": "CALCULATE ( [Longest Wait], 'Power Limit'[Power Limit] = 500 )",
+   "value": 2.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "500 Saving",
+   "dax": "CALCULATE ( [Saving], 'Power Limit'[Power Limit] = 500 )",
+   "value": 24921.78,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "500 Saving Share",
+   "dax": "CALCULATE ( [Saving Share], 'Power Limit'[Power Limit] = 500 )",
+   "value": 0.029711,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 axis days",
+   "dax": "CALCULATE ( [Days At Limit], 'Limit Result'[Limit kW] = 500 )",
+   "value": 24.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 axis saving",
+   "dax": "CALCULATE ( [Saving At Limit], 'Limit Result'[Limit kW] = 500 )",
+   "value": 24921.78,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "500 month 1",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 1 )",
+   "value": 500.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "500 month 2",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 2 )",
+   "value": 500.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "500 month 3",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 3 )",
+   "value": 500.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "500 month 4",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 4 )",
+   "value": 478.3,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "500 month 5",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 5 )",
+   "value": 495.42,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "500 month 6",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 6 )",
+   "value": 483.4,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "500 month 7",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 7 )",
+   "value": 478.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "500 month 8",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 8 )",
+   "value": 476.92,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "500 month 9",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 9 )",
+   "value": 498.16,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "500 month 10",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 10 )",
+   "value": 500.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "500 month 11",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 11 )",
+   "value": 500.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "500 month 12",
+   "dax": "CALCULATE ( [Month Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 12 )",
+   "value": 500.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/16",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 16 )",
+   "value": 235.88,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/16 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 16 )",
+   "value": 235.88,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/19",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 19 )",
+   "value": 280.08,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/19 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 19 )",
+   "value": 280.08,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/22",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 22 )",
+   "value": 500.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/22 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 22 )",
+   "value": 549.94,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/25",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 25 )",
+   "value": 34.34,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/25 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 25 )",
+   "value": 34.34,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/28",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 28 )",
+   "value": 430.84,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/28 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 28 )",
+   "value": 430.84,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/31",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 31 )",
+   "value": 496.3,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/31 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 31 )",
+   "value": 496.3,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/34",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 34 )",
+   "value": 500.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/34 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 34 )",
+   "value": 519.76,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/37",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 37 )",
+   "value": 500.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/37 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 37 )",
+   "value": 517.98,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/40",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 40 )",
+   "value": 464.74,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/40 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 40 )",
+   "value": 452.1,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/43",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 43 )",
+   "value": 252.14,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 1/43 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 1, 'Time of Day'[Slot] = 43 )",
+   "value": 252.14,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/16",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 16 )",
+   "value": 329.4,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/16 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 16 )",
+   "value": 329.4,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/19",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 19 )",
+   "value": 354.88,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/19 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 19 )",
+   "value": 354.88,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/22",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 22 )",
+   "value": 190.72,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/22 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 22 )",
+   "value": 190.72,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/25",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 25 )",
+   "value": 20.24,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/25 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 25 )",
+   "value": 20.24,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/28",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 28 )",
+   "value": 340.04,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/28 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 28 )",
+   "value": 340.04,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/31",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 31 )",
+   "value": 302.84,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/31 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 31 )",
+   "value": 302.84,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/34",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 34 )",
+   "value": 362.88,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/34 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 34 )",
+   "value": 362.88,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/37",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 37 )",
+   "value": 15.4,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/37 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 37 )",
+   "value": 15.4,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/40",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 40 )",
+   "value": 14.98,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/40 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 40 )",
+   "value": 14.98,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/43",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 43 )",
+   "value": 15.28,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 6/43 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 6, 'Time of Day'[Slot] = 43 )",
+   "value": 15.28,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/16",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 16 )",
+   "value": 285.98,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/16 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 16 )",
+   "value": 285.98,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/19",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 19 )",
+   "value": 500.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/19 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 19 )",
+   "value": 587.16,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/22",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 22 )",
+   "value": 500.0,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/22 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 22 )",
+   "value": 462.44,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/25",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 25 )",
+   "value": 26.34,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/25 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 25 )",
+   "value": 26.34,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/28",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 28 )",
+   "value": 353.66,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/28 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 28 )",
+   "value": 353.66,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/31",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 31 )",
+   "value": 320.34,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/31 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 31 )",
+   "value": 320.34,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/34",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 34 )",
+   "value": 208.38,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/34 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 34 )",
+   "value": 208.38,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/37",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 37 )",
+   "value": 300.32,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/37 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 37 )",
+   "value": 300.32,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/40",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 40 )",
+   "value": 295.48,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/40 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 40 )",
+   "value": 295.48,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/43",
+   "dax": "CALCULATE ( [Day Power With Limit], 'Power Limit'[Power Limit] = 500, 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 43 )",
+   "value": 16.28,
+   "tol": 0.02,
+   "source": "count.py"
+  },
+  {
+   "id": "500 day 11/43 now",
+   "dax": "CALCULATE ( [Day Power], 'Month'[Month Number] = 11, 'Time of Day'[Slot] = 43 )",
+   "value": 16.28,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "525 Power With Limit",
+   "dax": "CALCULATE ( [Power With Limit], 'Power Limit'[Power Limit] = 525 )",
+   "value": 525.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "525 Energy Waiting",
+   "dax": "CALCULATE ( [Energy Waiting], 'Power Limit'[Power Limit] = 525 )",
+   "value": 176.42,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "525 Waiting Share",
+   "dax": "CALCULATE ( [Waiting Share], 'Power Limit'[Power Limit] = 525 )",
+   "value": 0.000184,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "525 Days Waiting",
+   "dax": "CALCULATE ( [Days Waiting], 'Power Limit'[Power Limit] = 525 )",
+   "value": 14.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "525 Usual Wait",
+   "dax": "CALCULATE ( [Usual Wait], 'Power Limit'[Power Limit] = 525 )",
+   "value": 0.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "525 Longest Wait",
+   "dax": "CALCULATE ( [Longest Wait], 'Power Limit'[Power Limit] = 525 )",
+   "value": 1.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "525 Saving",
+   "dax": "CALCULATE ( [Saving], 'Power Limit'[Power Limit] = 525 )",
+   "value": 12983.32,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "525 Saving Share",
+   "dax": "CALCULATE ( [Saving Share], 'Power Limit'[Power Limit] = 525 )",
+   "value": 0.015478,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "525 axis days",
+   "dax": "CALCULATE ( [Days At Limit], 'Limit Result'[Limit kW] = 525 )",
+   "value": 14.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "525 axis saving",
+   "dax": "CALCULATE ( [Saving At Limit], 'Limit Result'[Limit kW] = 525 )",
+   "value": 12983.32,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "550 Power With Limit",
+   "dax": "CALCULATE ( [Power With Limit], 'Power Limit'[Power Limit] = 550 )",
+   "value": 550.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "550 Energy Waiting",
+   "dax": "CALCULATE ( [Energy Waiting], 'Power Limit'[Power Limit] = 550 )",
+   "value": 45.48,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "550 Waiting Share",
+   "dax": "CALCULATE ( [Waiting Share], 'Power Limit'[Power Limit] = 550 )",
+   "value": 4.7e-05,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "550 Days Waiting",
+   "dax": "CALCULATE ( [Days Waiting], 'Power Limit'[Power Limit] = 550 )",
+   "value": 4.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "550 Usual Wait",
+   "dax": "CALCULATE ( [Usual Wait], 'Power Limit'[Power Limit] = 550 )",
+   "value": 0.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "550 Longest Wait",
+   "dax": "CALCULATE ( [Longest Wait], 'Power Limit'[Power Limit] = 550 )",
+   "value": 1.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "550 Saving",
+   "dax": "CALCULATE ( [Saving], 'Power Limit'[Power Limit] = 550 )",
+   "value": 5857.98,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "550 Saving Share",
+   "dax": "CALCULATE ( [Saving Share], 'Power Limit'[Power Limit] = 550 )",
+   "value": 0.006984,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "550 axis days",
+   "dax": "CALCULATE ( [Days At Limit], 'Limit Result'[Limit kW] = 550 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "550 axis saving",
+   "dax": "CALCULATE ( [Saving At Limit], 'Limit Result'[Limit kW] = 550 )",
+   "value": 5857.98,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "575 Power With Limit",
+   "dax": "CALCULATE ( [Power With Limit], 'Power Limit'[Power Limit] = 575 )",
+   "value": 575.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "575 Energy Waiting",
+   "dax": "CALCULATE ( [Energy Waiting], 'Power Limit'[Power Limit] = 575 )",
+   "value": 7.91,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "575 Waiting Share",
+   "dax": "CALCULATE ( [Waiting Share], 'Power Limit'[Power Limit] = 575 )",
+   "value": 8e-06,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "575 Days Waiting",
+   "dax": "CALCULATE ( [Days Waiting], 'Power Limit'[Power Limit] = 575 )",
+   "value": 2.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "575 Usual Wait",
+   "dax": "CALCULATE ( [Usual Wait], 'Power Limit'[Power Limit] = 575 )",
+   "value": 0.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "575 Longest Wait",
+   "dax": "CALCULATE ( [Longest Wait], 'Power Limit'[Power Limit] = 575 )",
+   "value": 0.5,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "575 Saving",
+   "dax": "CALCULATE ( [Saving], 'Power Limit'[Power Limit] = 575 )",
+   "value": 1407.98,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "575 Saving Share",
+   "dax": "CALCULATE ( [Saving Share], 'Power Limit'[Power Limit] = 575 )",
+   "value": 0.001679,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "575 axis days",
+   "dax": "CALCULATE ( [Days At Limit], 'Limit Result'[Limit kW] = 575 )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "575 axis saving",
+   "dax": "CALCULATE ( [Saving At Limit], 'Limit Result'[Limit kW] = 575 )",
+   "value": 1407.98,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "600 Power With Limit",
+   "dax": "CALCULATE ( [Power With Limit], 'Power Limit'[Power Limit] = 600 )",
+   "value": 587.16,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "600 Energy Waiting",
+   "dax": "CALCULATE ( [Energy Waiting], 'Power Limit'[Power Limit] = 600 )",
+   "value": 0.0,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "600 Waiting Share",
+   "dax": "CALCULATE ( [Waiting Share], 'Power Limit'[Power Limit] = 600 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "600 Days Waiting",
+   "dax": "CALCULATE ( [Days Waiting], 'Power Limit'[Power Limit] = 600 )",
+   "value": 0.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "600 Usual Wait",
+   "dax": "CALCULATE ( [Usual Wait], 'Power Limit'[Power Limit] = 600 )",
+   "value": 0.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "600 Longest Wait",
+   "dax": "CALCULATE ( [Longest Wait], 'Power Limit'[Power Limit] = 600 )",
+   "value": 0.0,
+   "tol": 0,
+   "source": "count.py"
+  },
+  {
+   "id": "600 Saving",
+   "dax": "CALCULATE ( [Saving], 'Power Limit'[Power Limit] = 600 )",
+   "value": 0.0,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "600 Saving Share",
+   "dax": "CALCULATE ( [Saving Share], 'Power Limit'[Power Limit] = 600 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "600 axis days",
+   "dax": "CALCULATE ( [Days At Limit], 'Limit Result'[Limit kW] = 600 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "600 axis saving",
+   "dax": "CALCULATE ( [Saving At Limit], 'Limit Result'[Limit kW] = 600 )",
+   "value": 0.0,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "bill 89/30",
+   "dax": "CALCULATE ( [Bill], 'kW Rate'[kW Rate] = 89, 'kWh Price'[kWh Price] = 30 )",
+   "value": 838820.593,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "share 89/30",
+   "dax": "CALCULATE ( [Power Share], 'kW Rate'[kW Rate] = 89, 'kWh Price'[kWh Price] = 30 )",
+   "value": 0.656791,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "bill 30/20",
+   "dax": "CALCULATE ( [Bill], 'kW Rate'[kW Rate] = 30, 'kWh Price'[kWh Price] = 20 )",
+   "value": 377633.942,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "share 30/20",
+   "dax": "CALCULATE ( [Power Share], 'kW Rate'[kW Rate] = 30, 'kWh Price'[kWh Price] = 20 )",
+   "value": 0.491764,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "bill 150/60",
+   "dax": "CALCULATE ( [Bill], 'kW Rate'[kW Rate] = 150, 'kWh Price'[kWh Price] = 60 )",
+   "value": 1504315.026,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "share 150/60",
+   "dax": "CALCULATE ( [Power Share], 'kW Rate'[kW Rate] = 150, 'kWh Price'[kWh Price] = 60 )",
+   "value": 0.617246,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "bill 0/30",
+   "dax": "CALCULATE ( [Bill], 'kW Rate'[kW Rate] = 0, 'kWh Price'[kWh Price] = 30 )",
+   "value": 287891.013,
+   "tol": 0.5,
+   "source": "count.py"
+  },
+  {
+   "id": "share 0/30",
+   "dax": "CALCULATE ( [Power Share], 'kW Rate'[kW Rate] = 0, 'kWh Price'[kWh Price] = 30 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "energy charge 1",
+   "dax": "CALCULATE ( [Energy Charge], 'Month'[Month Number] = 1 )",
+   "value": 37871.487,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "energy charge 2",
+   "dax": "CALCULATE ( [Energy Charge], 'Month'[Month Number] = 2 )",
+   "value": 27449.202,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "energy charge 3",
+   "dax": "CALCULATE ( [Energy Charge], 'Month'[Month Number] = 3 )",
+   "value": 24069.123,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "energy charge 4",
+   "dax": "CALCULATE ( [Energy Charge], 'Month'[Month Number] = 4 )",
+   "value": 23630.94,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "energy charge 5",
+   "dax": "CALCULATE ( [Energy Charge], 'Month'[Month Number] = 5 )",
+   "value": 23717.784,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "energy charge 6",
+   "dax": "CALCULATE ( [Energy Charge], 'Month'[Month Number] = 6 )",
+   "value": 19621.392,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "energy charge 7",
+   "dax": "CALCULATE ( [Energy Charge], 'Month'[Month Number] = 7 )",
+   "value": 24502.323,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "energy charge 8",
+   "dax": "CALCULATE ( [Energy Charge], 'Month'[Month Number] = 8 )",
+   "value": 20567.829,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "energy charge 9",
+   "dax": "CALCULATE ( [Energy Charge], 'Month'[Month Number] = 9 )",
+   "value": 17364.921,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "energy charge 10",
+   "dax": "CALCULATE ( [Energy Charge], 'Month'[Month Number] = 10 )",
+   "value": 25399.695,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "energy charge 11",
+   "dax": "CALCULATE ( [Energy Charge], 'Month'[Month Number] = 11 )",
+   "value": 25865.283,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "energy charge 12",
+   "dax": "CALCULATE ( [Energy Charge], 'Month'[Month Number] = 12 )",
+   "value": 17831.034,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "Malaysia",
+   "dax": "CALCULATE ( [Example Share], Example[Country Order] = 2 )",
+   "value": 0.658752,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "one kW",
+   "dax": "[Year of One kW]",
+   "value": 1068.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "Korea",
+   "dax": "CALCULATE ( [Example Share], Example[Country Order] = 1 )",
+   "value": 0.3205,
+   "tol": 0.0001,
+   "source": "count.py"
+  }
+ ],
+ "outcomes": {}
+}
